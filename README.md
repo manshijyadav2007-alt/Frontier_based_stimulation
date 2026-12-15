@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous Mobile Robot Frontier Exploration Simulator
 
 A 2D grid-based mobile robotics simulator built in Python and Pygame that demonstrates **Frontier-Based Exploration** paired with **Breadth-First Search (BFS)** pathfinding in unknown indoor environments.
@@ -18,3 +19,7 @@ An autonomous mobile robot is placed inside an unknown environment with no pre-l
 ```bash
 pip install pygame
 python my_frontier_robot.py
+=======
+# Frontier_based_stimulation
+2D mobile robotics simulator in Python &amp; Pygame demonstrating autonomous Frontier-Based Exploration and Breadth-First Search (BFS) shortest-path planning in unknown indoor environments.
+>>>>>>> a5f9d960b0ddcc174ec047999fb465723f1606c9
